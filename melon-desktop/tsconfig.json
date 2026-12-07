@@ -11,6 +11,7 @@
     "forceConsistentCasingInFileNames": true,
     "resolveJsonModule": true,
     "sourceMap": true,
+    "removeComments": true,
     "types": ["node"]
   },
   "include": ["src/**/*.ts"]

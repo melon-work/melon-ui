@@ -392,7 +392,7 @@ const mockMemories: any[] = [
   },
   {
     id: nextMemoryId(), memoryType: 'reference', title: '协议分帧规范位置',
-    content: '未公开的设计文档；帧格式以后端 melon-protocol crate 为准。',
+    content: '帧格式以后端 melon-protocol crate 为准。',
     createdAt: now - 6 * HOUR, updatedAt: now - 6 * HOUR,
   },
 ]
