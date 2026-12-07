@@ -1,0 +1,115 @@
+{
+  "logo": {
+    "icon": "M",
+    "iconUrl": "./watermelon-64.png",
+    "text": "Melon"
+  },
+  "menus": [
+    {
+      "id": "file",
+      "label": "文件",
+      "items": [
+        { "label": "新建项目", "action": "cmd:new-project" },
+        { "label": "打开文件", "action": "cmd:open-file" },
+        { "label": "打开文件夹", "action": "cmd:open-folder" },
+        { "separator": true },
+        { "label": "保存", "action": "cmd:save" },
+        { "label": "另存为...", "action": "cmd:save-as" },
+        { "separator": true },
+        { "label": "关闭项目", "action": "cmd:close-project" },
+        { "label": "退出", "action": "cmd:quit" }
+      ]
+    },
+    {
+      "id": "edit",
+      "label": "编辑",
+      "items": [
+        { "label": "撤销", "action": "cmd:undo" },
+        { "label": "重做", "action": "cmd:redo" },
+        { "separator": true },
+        { "label": "剪切", "action": "cmd:cut" },
+        { "label": "复制", "action": "cmd:copy" },
+        { "label": "粘贴", "action": "cmd:paste" },
+        { "separator": true },
+        { "label": "查找", "action": "cmd:find" },
+        { "label": "替换", "action": "cmd:replace" }
+      ]
+    },
+    {
+      "id": "view",
+      "label": "视图",
+      "items": [
+        { "label": "命令面板", "action": "cmd:open-command-palette" },
+        { "separator": true },
+        { "label": "项目", "shortcut": "Alt+1", "action": "view:project-panel" },
+        { "label": "结构", "shortcut": "Alt+7", "action": "view:structure" },
+        { "separator": true },
+        { "label": "终端", "shortcut": "Alt+F12", "action": "view:terminal" },
+        { "label": "问题", "shortcut": "Alt+6", "action": "view:problems" },
+        { "separator": true },
+        { "label": "拆分编辑器", "action": "cmd:split-editor" },
+        { "label": "关闭分屏", "action": "cmd:close-group" },
+        { "label": "聚焦下一个分屏", "action": "cmd:focus-next-group" },
+        { "label": "聚焦上一个分屏", "action": "cmd:focus-prev-group" },
+        { "separator": true },
+        { "label": "左面板悬浮显示", "action": "cmd:panel.left-mode-toggle", "checked": "layout.panelLeftDisplayMode == 'floating'" },
+        { "label": "右面板悬浮显示", "action": "cmd:panel.right-mode-toggle", "checked": "layout.panelRightDisplayMode == 'floating'" },
+        { "label": "底部面板悬浮显示", "action": "cmd:panel.bottom-mode-toggle", "checked": "layout.panelBottomDisplayMode == 'floating'" },
+        { "label": "阅读内容全宽", "action": "cmd:view.content-width-toggle", "checked": "layout.contentWidthMode == 'full'" },
+        { "separator": true },
+        { "label": "标题栏：保存按钮", "action": "cmd:titlebar.save-toggle", "checked": "layout.titlebarSave" },
+        { "label": "标题栏：命令面板按钮", "action": "cmd:titlebar.command-palette-toggle", "checked": "layout.titlebarCommandPalette" },
+        { "label": "标题栏：终端按钮", "action": "cmd:titlebar.terminal-toggle", "checked": "layout.titlebarTerminal" },
+        { "separator": true },
+        { "label": "全屏", "action": "cmd:toggle-fullscreen", "checked": "isFullscreen" }
+      ]
+    },
+    {
+      "id": "run",
+      "label": "运行",
+      "items": [
+        { "label": "运行测试", "action": "cmd:test.run" },
+        { "label": "测试面板", "action": "cmd:open-test-view" },
+        { "separator": true },
+        { "label": "新建终端", "action": "cmd:terminal.new" },
+        { "label": "切换终端面板", "action": "cmd:terminal.toggle" },
+        { "label": "终止当前终端", "action": "cmd:terminal.kill-active" }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "工具",
+      "items": [
+        { "label": "设置", "action": "cmd:open-settings" },
+        { "label": "插件", "action": "cmd:open-plugins" },
+        { "label": "插件系统", "action": "cmd:open-system-entities" },
+        { "label": "用户管理", "action": "cmd:open-user-management" }
+      ]
+    },
+    {
+      "id": "help",
+      "label": "帮助",
+      "items": [
+        { "label": "快捷键", "action": "view:help-shortcuts" },
+        { "separator": true },
+        { "label": "关于 Melon Work", "action": "view:about" }
+      ]
+    }
+  ],
+  "toolbar": [
+    { "icon": "💾", "title": "保存（Ctrl+S）", "action": "cmd:save", "when": "layout.titlebarSave" },
+    { "icon": "⌘", "title": "命令面板（Ctrl+Shift+P）", "action": "cmd:open-command-palette", "when": "layout.titlebarCommandPalette" },
+    { "icon": ">_", "title": "终端面板（Alt+F12）", "action": "cmd:terminal.toggle", "when": "layout.titlebarTerminal" }
+  ],
+  "areas": {
+    "left": [],
+    "center": [
+      { "id": "project-name", "viewId": "project-name-badge" },
+      { "id": "search", "viewId": "search-box" }
+    ],
+    "right": [
+      { "id": "instance", "viewId": "instance-switcher" },
+      { "id": "user", "viewId": "user-menu" }
+    ]
+  }
+}

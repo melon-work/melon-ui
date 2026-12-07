@@ -1,0 +1,25 @@
+{
+  "name": "melon-desktop",
+  "version": "0.1.0",
+  "description": "Melon Work 桌面壳（Electron），拉起 melon-sys 后端并加载 melon-web 前端",
+  "main": "dist/main.js",
+  "scripts": {
+    "build:ts": "tsc",
+    "dev": "tsc && electron .",
+    "build": "tsc && electron-builder",
+    "test": "tsc && node --test dist/",
+    "clean": "rmdir /s /q dist release frontend 2>nul & exit /b 0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "overrides": {
+    "dmg-license": false
+  }
+}

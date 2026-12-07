@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- 相对路径：base './' 兼容 dev server / 后端静态托管 / Electron loadFile -->
+  <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+  <title>Melon Work</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body, #app { height: 100%; overflow: hidden; }
+    /* 全局滚动条兜底（主题色，--bg-lighter 由 theme/index.ts 运行时注入 :root）：
+       仅用 ::-webkit-scrollbar，不用 scrollbar-width/scrollbar-color——
+       Chrome 121+ 标准属性非 auto 值会禁用 webkit 自定义滚动条，全局声明会压掉
+       各组件的 hover/圆角等定制。组件内类前缀的 scoped 规则特异性更高，可覆盖此默认。 */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--bg-lighter); border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #5a5d5f; }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

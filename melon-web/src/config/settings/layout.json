@@ -1,0 +1,52 @@
+{
+  "id": "layout",
+  "label": "布局",
+  "category": "layout",
+  "icon": "▦",
+  "scope": "global",
+  "schema": {
+    "panelLeftDisplayMode": {
+      "type": "enum",
+      "default": "embedded",
+      "enum": ["embedded", "floating"],
+      "enumLabels": { "embedded": "嵌入", "floating": "悬浮" },
+      "description": "左侧面板显示模式（嵌入压缩主区域 / 悬浮覆盖主区域）"
+    },
+    "panelRightDisplayMode": {
+      "type": "enum",
+      "default": "embedded",
+      "enum": ["embedded", "floating"],
+      "enumLabels": { "embedded": "嵌入", "floating": "悬浮" },
+      "description": "右侧面板显示模式（嵌入压缩主区域 / 悬浮覆盖主区域）"
+    },
+    "panelBottomDisplayMode": {
+      "type": "enum",
+      "default": "embedded",
+      "enum": ["embedded", "floating"],
+      "enumLabels": { "embedded": "嵌入", "floating": "悬浮" },
+      "description": "底部面板显示模式（嵌入压缩主区域 / 悬浮覆盖主区域）"
+    },
+    "titlebarSave": {
+      "type": "boolean",
+      "default": true,
+      "description": "标题栏工具栏显示「保存」按钮"
+    },
+    "titlebarCommandPalette": {
+      "type": "boolean",
+      "default": true,
+      "description": "标题栏工具栏显示「命令面板」按钮"
+    },
+    "titlebarTerminal": {
+      "type": "boolean",
+      "default": true,
+      "description": "标题栏工具栏显示「终端」按钮"
+    },
+    "contentWidthMode": {
+      "type": "enum",
+      "default": "centered",
+      "enum": ["centered", "full"],
+      "enumLabels": { "centered": "居中", "full": "全宽" },
+      "description": "阅读型内容宽度（markdown 预览 / 帮助文档 / AI 会话）：居中留白或占满主区域"
+    }
+  }
+}

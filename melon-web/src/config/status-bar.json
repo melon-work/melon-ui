@@ -1,0 +1,46 @@
+{
+  "left": [
+    {
+      "id": "lsp-status",
+      "viewId": "lsp-status"
+    },
+    {
+      "id": "git-branch",
+      "viewId": "git-branch"
+    },
+    {
+      "id": "git-changes",
+      "viewId": "git-changes"
+    }
+  ],
+  "right": [
+    {
+      "id": "connection-status",
+      "viewId": "connection-status"
+    },
+    {
+      "id": "notification-bell",
+      "viewId": "notification-bell"
+    },
+    {
+      "id": "cursor-position",
+      "viewId": "cursor-position"
+    },
+    {
+      "id": "file-encoding",
+      "viewId": "file-encoding"
+    },
+    {
+      "id": "eol-format",
+      "viewId": "eol-format"
+    },
+    {
+      "id": "language-mode",
+      "viewId": "language-mode"
+    },
+    {
+      "id": "app-version",
+      "viewId": "app-version"
+    }
+  ]
+}

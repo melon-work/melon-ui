@@ -1,0 +1,960 @@
+[
+  {
+    "id": "project-panel",
+    "title": "项目",
+    "icon": "📁",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "left",
+    "contextMenu": "framework",
+    "showHeader": true,
+    "component": "project-panel/ProjectPanel.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "tree:refresh"
+      },
+      {
+        "id": "locate-current",
+        "icon": "◎",
+        "tooltip": "定位到当前文件（在文件树中展开并高亮主区域当前标签页的文件）",
+        "event": "tree:locate-current"
+      },
+      {
+        "id": "collapse",
+        "icon": "◀",
+        "tooltip": "折叠全部",
+        "event": "tree:collapse-all"
+      },
+      {
+        "id": "show-hidden",
+        "icon": "👁",
+        "tooltip": "显示全部文件（含 . 开头条目）",
+        "event": "tree:show-hidden",
+        "checked": "showHiddenFiles"
+      }
+    ]
+  },
+  {
+    "id": "structure",
+    "title": "结构",
+    "icon": "📐",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "right",
+    "showHeader": true,
+    "component": "structure/StructureView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "structure:refresh"
+      }
+    ]
+  },
+  {
+    "id": "tasks",
+    "title": "任务",
+    "icon": "📋",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "right",
+    "showHeader": true,
+    "component": "tasks/TasksView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "tasks:refresh"
+      }
+    ]
+  },
+  {
+    "id": "flows",
+    "title": "流程",
+    "icon": "🔀",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "right",
+    "showHeader": true,
+    "component": "flows/FlowView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "flows:refresh"
+      }
+    ]
+  },
+  {
+    "id": "flow-canvas",
+    "title": "流程画布",
+    "icon": "🔀",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": false,
+    "component": "flows/FlowCanvas.vue"
+  },
+  {
+    "id": "flow-editor",
+    "title": "流程编辑",
+    "icon": "✏️",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": false,
+    "component": "flows/FlowEditor.vue"
+  },
+  {
+    "id": "flow-data-panel",
+    "title": "运行数据",
+    "icon": "🧾",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": false,
+    "component": "flows/FlowDataPanel.vue"
+  },
+  {
+    "id": "terminal",
+    "title": "终端",
+    "icon": "💻",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "bottom-left",
+    "contextMenu": "custom",
+    "showHeader": false,
+    "keepAlive": true,
+    "component": "terminal/TerminalView.vue"
+  },
+  {
+    "id": "problems",
+    "title": "问题",
+    "icon": "⚠",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "bottom-left",
+    "showHeader": true,
+    "component": "problems/ProblemsView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "problems:refresh"
+      },
+      {
+        "id": "clear",
+        "icon": "✕",
+        "tooltip": "清空",
+        "event": "problems:clear"
+      }
+    ]
+  },
+  {
+    "id": "output",
+    "title": "输出",
+    "icon": "📄",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "bottom-left",
+    "showHeader": true,
+    "component": "output/OutputView.vue",
+    "headerActions": [
+      {
+        "id": "copy",
+        "icon": "⧉",
+        "tooltip": "复制全部输出",
+        "event": "output:copy"
+      },
+      {
+        "id": "clear",
+        "icon": "✕",
+        "tooltip": "清空",
+        "event": "output:clear"
+      }
+    ]
+  },
+  {
+    "id": "test",
+    "title": "测试",
+    "icon": "🧪",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "bottom-left",
+    "showHeader": true,
+    "component": "test/TestView.vue",
+    "headerActions": [
+      {
+        "id": "run",
+        "icon": "▶",
+        "tooltip": "运行",
+        "event": "test:run"
+      },
+      {
+        "id": "rerun-failed",
+        "icon": "⟳",
+        "tooltip": "重跑失败",
+        "event": "test:rerun-failed"
+      },
+      {
+        "id": "stop",
+        "icon": "■",
+        "tooltip": "停止",
+        "event": "test:stop"
+      },
+      {
+        "id": "clear",
+        "icon": "✕",
+        "tooltip": "清空",
+        "event": "test:clear"
+      }
+    ]
+  },
+  {
+    "id": "debug",
+    "title": "调试",
+    "icon": "🐛",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "bottom-right",
+    "showHeader": false,
+    "component": "debug/DebugView.vue"
+  },
+  {
+    "id": "git",
+    "title": "Git",
+    "icon": "⚖",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "bottom-right",
+    "showHeader": true,
+    "component": "git/GitView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "git:refresh"
+      }
+    ]
+  },
+  {
+    "id": "todo",
+    "title": "TODO",
+    "icon": "☐",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "bottom-right",
+    "showHeader": true,
+    "component": "todo/TodoView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "todo:refresh"
+      },
+      {
+        "id": "add",
+        "icon": "+",
+        "tooltip": "新建",
+        "event": "todo:add"
+      }
+    ]
+  },
+  {
+    "id": "settings",
+    "title": "设置",
+    "icon": "⚙",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": true,
+    "component": "settings/SettingsView.vue"
+  },
+  {
+    "id": "search-results",
+    "title": "搜索结果",
+    "icon": "🔍",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "left",
+    "showHeader": true,
+    "component": "search/SearchResultsView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "search:refresh"
+      }
+    ]
+  },
+  {
+    "id": "favorites",
+    "title": "收藏夹",
+    "icon": "⭐",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "left",
+    "showHeader": true,
+    "component": "favorites/FavoritesView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "favorites:refresh"
+      }
+    ]
+  },
+  {
+    "id": "database",
+    "title": "数据库",
+    "icon": "💻",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "left",
+    "showHeader": true,
+    "component": "database/DatabaseView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "database:refresh"
+      }
+    ]
+  },
+  {
+    "id": "plugins",
+    "title": "插件",
+    "icon": "🧩",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "left",
+    "showHeader": true,
+    "component": "plugins/PluginsView.vue",
+    "headerActions": [
+      {
+        "id": "scan",
+        "icon": "⇊",
+        "tooltip": "扫描新插件"
+      },
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新"
+      }
+    ]
+  },
+  {
+    "id": "plugin-detail",
+    "title": "插件详情",
+    "icon": "🧩",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "component": "plugins/PluginDetailView.vue"
+  },
+  {
+    "id": "system-entities",
+    "title": "插件系统",
+    "icon": "⚙",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "left",
+    "showHeader": true,
+    "component": "system-entities/SystemEntitiesView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新"
+      }
+    ]
+  },
+  {
+    "id": "entity-detail",
+    "title": "实体详情",
+    "icon": "⚙",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": true,
+    "component": "system-entities/SystemEntityDetailView.vue"
+  },
+  {
+    "id": "user-management",
+    "title": "用户",
+    "icon": "👤",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "left",
+    "showHeader": true,
+    "component": "user-management/UserManagementView.vue",
+    "headerActions": [
+      {
+        "id": "new",
+        "icon": "＋",
+        "tooltip": "新建用户"
+      },
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新"
+      }
+    ]
+  },
+  {
+    "id": "user-detail",
+    "title": "用户详情",
+    "icon": "👤",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": true,
+    "component": "user-management/UserDetailView.vue"
+  },
+  {
+    "id": "create-user-dialog",
+    "title": "新建用户",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "showHeader": true,
+    "component": "user-management/CreateUserDialog.vue",
+    "dialog": {
+      "width": "420px",
+      "closeOnOverlay": false
+    }
+  },
+  {
+    "id": "reset-password-dialog",
+    "title": "重置密码",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "showHeader": true,
+    "component": "user-management/ResetPasswordDialog.vue",
+    "dialog": {
+      "width": "420px",
+      "closeOnOverlay": false
+    }
+  },
+  {
+    "id": "edit-user-dialog",
+    "title": "编辑用户",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "showHeader": true,
+    "component": "user-management/EditUserDialog.vue",
+    "dialog": {
+      "width": "420px",
+      "closeOnOverlay": false
+    }
+  },
+  {
+    "id": "change-my-password-dialog",
+    "title": "修改密码",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "showHeader": true,
+    "component": "user-management/ChangeMyPasswordDialog.vue",
+    "dialog": {
+      "width": "420px",
+      "closeOnOverlay": false
+    }
+  },
+  {
+    "id": "cargo",
+    "title": "Cargo",
+    "icon": "♻",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "right",
+    "showHeader": true,
+    "component": "cargo/CargoView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "cargo:refresh"
+      }
+    ]
+  },
+  {
+    "id": "modules",
+    "title": "模块",
+    "icon": "⚖",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "right",
+    "showHeader": true,
+    "component": "modules/ModulesView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新",
+        "event": "modules:refresh"
+      }
+    ]
+  },
+  {
+    "id": "ai-assistant",
+    "title": "AI 助手",
+    "icon": "🤖",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": true,
+    "component": "ai-assistant/AiAssistantView.vue",
+    "headerActions": [
+      {
+        "id": "clear",
+        "icon": "✕",
+        "tooltip": "清空对话",
+        "event": "ai:clear"
+      }
+    ]
+  },
+  {
+    "id": "ai-sessions",
+    "title": "AI 会话",
+    "icon": "💬",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "left",
+    "contextMenu": "framework",
+    "showHeader": true,
+    "component": "ai-sessions/AiSessionsView.vue",
+    "headerActions": [
+      {
+        "id": "new-session",
+        "icon": "➕",
+        "tooltip": "新建会话",
+        "event": "ai:new-session"
+      }
+    ]
+  },
+  {
+    "id": "ai-worktree-diff-dialog",
+    "title": "Worktree 改动",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "dialog": {
+      "width": "860px",
+      "height": "72vh"
+    },
+    "showHeader": true,
+    "component": "ai-sessions/WorktreeDiffDialog.vue"
+  },
+  {
+    "id": "water-chat",
+    "title": "Water 会话",
+    "icon": "🌊",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": true,
+    "component": "water/WaterChatView.vue"
+  },
+  {
+    "id": "water-sessions",
+    "title": "Water 会话",
+    "icon": "💧",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "left",
+    "contextMenu": "framework",
+    "showHeader": true,
+    "component": "water/WaterSessionsView.vue",
+    "headerActions": [
+      {
+        "id": "scope-project",
+        "icon": "项目",
+        "tooltip": "本项目：仅显示当前工作区的会话",
+        "event": "water:scope-project",
+        "checked": "waterSessionScope == 'project'",
+        "compact": true
+      },
+      {
+        "id": "scope-all",
+        "icon": "全部",
+        "tooltip": "全部会话：显示所有项目的会话（按目录分组）",
+        "event": "water:scope-all",
+        "checked": "waterSessionScope == 'all'",
+        "compact": true
+      },
+      {
+        "id": "new-session",
+        "icon": "➕",
+        "tooltip": "新建 Water 会话",
+        "event": "water:new-session"
+      }
+    ]
+  },
+  {
+    "id": "water-activity",
+    "title": "Water 活动",
+    "icon": "🌊",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "bottom-left",
+    "showHeader": true,
+    "component": "water/WaterActivityView.vue"
+  },
+  {
+    "id": "water-context",
+    "title": "Context 组装能力",
+    "icon": "🧩",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "right",
+    "showHeader": true,
+    "component": "water/WaterContextView.vue"
+  },
+  {
+    "id": "water-review-dialog",
+    "title": "审查改动",
+    "icon": "🔍",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "dialog": {
+      "width": "80vw",
+      "height": "75vh"
+    },
+    "showHeader": true,
+    "component": "water/WaterReviewDialog.vue"
+  },
+  {
+    "id": "water-context-replay",
+    "title": "上下文存档",
+    "icon": "🗂",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "dialog": {
+      "width": "84vw",
+      "height": "80vh"
+    },
+    "showHeader": false,
+    "component": "water/ContextReplayDialog.vue"
+  },
+  {
+    "id": "open-folder-dialog",
+    "title": "打开文件夹",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "dialog": {
+      "width": "640px",
+      "closeOnOverlay": false
+    },
+    "showHeader": true,
+    "component": "open-folder/OpenFolderDialog.vue"
+  },
+  {
+    "id": "about",
+    "title": "关于 Melon Work",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "dialog": {
+      "width": "420px"
+    },
+    "showHeader": true,
+    "component": "about/AboutDialog.vue"
+  },
+  {
+    "id": "new-project",
+    "title": "新建项目",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "showHeader": true,
+    "component": "new-project/NewProjectDialog.vue",
+    "dialog": {
+      "width": "560px",
+      "closeOnOverlay": false
+    }
+  },
+  {
+    "id": "help-shortcuts",
+    "title": "快捷键",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "dialog": {
+      "width": "560px"
+    },
+    "showHeader": true,
+    "component": "help-shortcuts/HelpShortcutsDialog.vue"
+  },
+  {
+    "id": "command-palette",
+    "title": "命令面板",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "dialog",
+    "dialog": {
+      "width": "560px"
+    },
+    "showHeader": false,
+    "component": "command-palette/CommandPalette.vue"
+  },
+  {
+    "id": "api-docs",
+    "title": "API 文档",
+    "icon": "📚",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": true,
+    "component": "external/ExternalView.vue"
+  },
+  {
+    "id": "welcome-page",
+    "title": "欢迎",
+    "icon": "🏠",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": true,
+    "component": "welcome/WelcomePage.vue"
+  },
+  {
+    "id": "editor",
+    "title": "编辑器",
+    "icon": "📄",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "contextMenu": "custom",
+    "showHeader": true,
+    "component": "editor/EditorView.vue"
+  },
+  {
+    "id": "image-preview",
+    "title": "图片预览",
+    "icon": "🖼",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": false,
+    "component": "image-preview/ImagePreview.vue"
+  },
+  {
+    "id": "markdown-preview",
+    "title": "Markdown 预览",
+    "icon": "📝",
+    "singleton": false,
+    "closable": true,
+    "editable": true,
+    "defaultTarget": "main",
+    "showHeader": true,
+    "component": "markdown-preview/MarkdownPreview.vue",
+    "headerActions": [
+      {
+        "id": "preview",
+        "icon": "👁",
+        "tooltip": "预览",
+        "event": "md:preview"
+      },
+      {
+        "id": "edit",
+        "icon": "✎",
+        "tooltip": "编辑",
+        "event": "md:edit"
+      }
+    ]
+  },
+  {
+    "id": "html-preview",
+    "title": "网页预览",
+    "icon": "🌐",
+    "singleton": false,
+    "closable": true,
+    "editable": true,
+    "defaultTarget": "main",
+    "showHeader": true,
+    "component": "html-preview/HtmlPreview.vue"
+  },
+  {
+    "id": "office-preview",
+    "title": "文档预览",
+    "icon": "📑",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": false,
+    "component": "office-preview/OfficePreview.vue"
+  },
+  {
+    "id": "text-readonly",
+    "title": "只读查看",
+    "icon": "📄",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": false,
+    "component": "text-readonly/TextReadonlyViewer.vue"
+  },
+  {
+    "id": "wujie-plugin",
+    "title": "插件",
+    "icon": "🔌",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "left",
+    "showHeader": true,
+    "component": "plugin/PluginView.vue"
+  },
+  {
+    "id": "project-name-badge",
+    "title": "项目名",
+    "singleton": true,
+    "closable": false,
+    "component": "titlebar/ProjectNameBadge.vue"
+  },
+  {
+    "id": "search-box",
+    "title": "搜索",
+    "singleton": true,
+    "closable": false,
+    "component": "titlebar/SearchBox.vue"
+  },
+  {
+    "id": "instance-switcher",
+    "title": "实例切换",
+    "singleton": true,
+    "closable": false,
+    "component": "titlebar/InstanceSwitcher.vue"
+  },
+  {
+    "id": "user-menu",
+    "title": "用户菜单",
+    "singleton": true,
+    "closable": false,
+    "component": "titlebar/UserMenu.vue"
+  },
+  {
+    "id": "lsp-status",
+    "title": "LSP 状态",
+    "singleton": true,
+    "closable": false,
+    "component": "statusbar/LspStatus.vue"
+  },
+  {
+    "id": "git-branch",
+    "title": "Git 分支",
+    "singleton": true,
+    "closable": false,
+    "component": "statusbar/GitBranch.vue"
+  },
+  {
+    "id": "git-changes",
+    "title": "Git 更改",
+    "singleton": true,
+    "closable": false,
+    "component": "statusbar/GitChanges.vue"
+  },
+  {
+    "id": "cursor-position",
+    "title": "光标位置",
+    "singleton": true,
+    "closable": false,
+    "component": "statusbar/CursorPosition.vue"
+  },
+  {
+    "id": "file-encoding",
+    "title": "文件编码",
+    "singleton": true,
+    "closable": false,
+    "component": "statusbar/FileEncoding.vue"
+  },
+  {
+    "id": "eol-format",
+    "title": "换行符",
+    "singleton": true,
+    "closable": false,
+    "component": "statusbar/EolFormat.vue"
+  },
+  {
+    "id": "language-mode",
+    "title": "语言模式",
+    "singleton": true,
+    "closable": false,
+    "component": "statusbar/LanguageMode.vue"
+  },
+  {
+    "id": "app-version",
+    "title": "版本",
+    "singleton": true,
+    "closable": false,
+    "component": "statusbar/AppVersion.vue"
+  },
+  {
+    "id": "notification-bell",
+    "title": "通知",
+    "singleton": true,
+    "closable": false,
+    "component": "statusbar/NotificationBell.vue"
+  },
+  {
+    "id": "connection-status",
+    "title": "连接状态",
+    "singleton": true,
+    "closable": false,
+    "component": "statusbar/ConnectionStatus.vue"
+  },
+  {
+    "id": "water-status",
+    "title": "Water 状态",
+    "icon": "🌊",
+    "singleton": true,
+    "closable": false,
+    "showHeader": false,
+    "component": "statusbar/WaterStatus.vue"
+  },
+  {
+    "id": "contributions",
+    "title": "贡献点",
+    "icon": "🎛",
+    "singleton": true,
+    "closable": true,
+    "defaultTarget": "left",
+    "showHeader": true,
+    "component": "contributions/ContributionsView.vue",
+    "headerActions": [
+      {
+        "id": "refresh",
+        "icon": "↻",
+        "tooltip": "刷新"
+      }
+    ]
+  },
+  {
+    "id": "contribution-detail",
+    "title": "贡献详情",
+    "icon": "🎛",
+    "singleton": false,
+    "closable": true,
+    "defaultTarget": "main",
+    "showHeader": true,
+    "component": "contributions/ContributionDetailView.vue"
+  }
+]

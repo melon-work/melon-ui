@@ -1,0 +1,38 @@
+{
+  "id": "editor",
+  "label": "编辑器",
+  "category": "editor",
+  "scope": "workspace",
+  "schema": {
+    "fontSize": { "type": "number", "default": 14, "min": 8, "max": 32, "description": "编辑器字体大小" },
+    "tabSize": { "type": "number", "default": 4, "min": 1, "max": 16, "description": "缩进空格数" },
+    "insertSpaces": { "type": "boolean", "default": true, "description": "使用空格而非 Tab 缩进" },
+    "minimap": {
+      "type": "object",
+      "default": { "enabled": true },
+      "properties": { "enabled": { "type": "boolean", "default": true, "description": "显示缩略图" } }
+    },
+    "lineNumbers": {
+      "type": "enum",
+      "default": "on",
+      "enum": ["off", "on", "relative", "interval"],
+      "enumLabels": { "off": "关闭", "on": "开启", "relative": "相对", "interval": "区间" },
+      "description": "行号显示"
+    },
+    "wordWrap": {
+      "type": "enum",
+      "default": "off",
+      "enum": ["off", "on", "wordWrapColumn"],
+      "enumLabels": { "off": "关闭", "on": "开启", "wordWrapColumn": "按列" },
+      "description": "换行模式"
+    },
+    "renderWhitespace": {
+      "type": "enum",
+      "default": "selection",
+      "enum": ["none", "selection", "all"],
+      "enumLabels": { "none": "无", "selection": "选中", "all": "全部" },
+      "description": "显示空白字符"
+    },
+    "scrollBeyondLastLine": { "type": "boolean", "default": true, "description": "滚动超过最后一行" }
+  }
+}

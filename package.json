@@ -1,0 +1,6 @@
+{
+  "name": "melon-ui",
+  "private": true,
+  "description": "Melon Work 前端工作区（npm workspaces）：melon-web。依赖统一在本目录安装，各应用的构建与测试命令仍在各自目录执行。",
+  "workspaces": ["melon-web"]
+}

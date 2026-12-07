@@ -1,0 +1,20 @@
+# 编译产物
+dist/
+release/
+
+# 构建时填充的前端产物（由 pack-desktop.bat 从 melon-web/dist 复制）
+frontend/
+
+# 依赖
+node_modules/
+
+# Electron 运行时缓存（不应入库）
+.electron-cache/
+.electron-data/
+
+# 后端 data/plugins 空壳 staging（pack-desktop.bat 组装，extraResources 引用）
+.backend-staging/
+
+# 日志
+*.log
+npm-debug.log*

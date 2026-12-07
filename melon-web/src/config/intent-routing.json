@@ -1,0 +1,26 @@
+{
+  "open-file": {
+    "strategy": "file-extension",
+    "field": "filePath",
+    "routes": {
+      ".png": "image-preview",
+      ".jpg": "image-preview",
+      ".jpeg": "image-preview",
+      ".gif": "image-preview",
+      ".svg": "image-preview",
+      ".webp": "image-preview",
+      ".md": "markdown-preview",
+      ".mdx": "markdown-preview",
+      ".html": "html-preview",
+      ".htm": "html-preview",
+      ".pdf": "office-preview",
+      ".docx": "office-preview",
+      ".doc": "office-preview",
+      ".xlsx": "office-preview",
+      ".xls": "office-preview",
+      ".pptx": "office-preview",
+      ".ppt": "office-preview"
+    },
+    "fallback": "editor"
+  }
+}

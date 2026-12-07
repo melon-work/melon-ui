@@ -1,0 +1,23 @@
+{
+  "id": "terminal",
+  "label": "终端",
+  "category": "terminal",
+  "scope": "global",
+  "schema": {
+    "defaultShell": {
+      "type": "string",
+      "default": "",
+      "description": "默认 shell（空=系统默认：Windows pwsh/bash，Unix bash）"
+    },
+    "fontSize": { "type": "number", "default": 14, "min": 8, "max": 32, "description": "终端字号" },
+    "scrollback": {
+      "type": "number",
+      "default": 1000,
+      "min": 100,
+      "max": 100000,
+      "step": 100,
+      "description": "滚动缓冲行数"
+    },
+    "cursorBlink": { "type": "boolean", "default": true, "description": "光标闪烁" }
+  }
+}

@@ -1,0 +1,528 @@
+[
+  {
+    "id": "open-file",
+    "label": "打开文件",
+    "description": "在编辑器中打开选中的文件",
+    "category": "file",
+    "handlerType": "intent",
+    "icon": "📂",
+    "source": "builtin"
+  },
+  {
+    "id": "open-folder",
+    "label": "打开文件夹",
+    "description": "选择并打开工作区目录",
+    "category": "file",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Shift+O",
+    "icon": "📂",
+    "source": "builtin"
+  },
+  {
+    "id": "new-project",
+    "label": "新建项目…",
+    "description": "创建新项目目录并打开为工作区（可选 AI 生成脚手架）",
+    "category": "file",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Alt+N",
+    "source": "builtin"
+  },
+  {
+    "id": "save",
+    "label": "保存",
+    "description": "保存当前文件改动到磁盘",
+    "category": "file",
+    "handlerType": "action",
+    "shortcut": "Ctrl+S",
+    "icon": "💾",
+    "source": "builtin"
+  },
+  {
+    "id": "save-as",
+    "label": "另存为",
+    "description": "将当前文件另存为新路径",
+    "category": "file",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Shift+S",
+    "source": "builtin"
+  },
+  {
+    "id": "close-project",
+    "label": "关闭项目",
+    "description": "关闭当前工作区",
+    "category": "file",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Shift+W",
+    "source": "builtin"
+  },
+  {
+    "id": "quit",
+    "label": "退出",
+    "description": "web 退出登录回落登录页，desktop 退出软件",
+    "category": "file",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Q",
+    "source": "builtin"
+  },
+  {
+    "id": "undo",
+    "label": "撤销",
+    "description": "撤销上一步编辑",
+    "category": "edit",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Z",
+    "source": "builtin"
+  },
+  {
+    "id": "redo",
+    "label": "重做",
+    "description": "重做已撤销的编辑",
+    "category": "edit",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Y",
+    "source": "builtin"
+  },
+  {
+    "id": "cut",
+    "label": "剪切",
+    "description": "剪切选中内容到剪贴板",
+    "category": "edit",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "copy",
+    "label": "复制",
+    "description": "复制选中内容到剪贴板",
+    "category": "edit",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "paste",
+    "label": "粘贴",
+    "description": "从剪贴板粘贴内容",
+    "category": "edit",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "find",
+    "label": "查找",
+    "description": "在当前文件中查找文本",
+    "category": "edit",
+    "handlerType": "action",
+    "shortcut": "Ctrl+F",
+    "source": "builtin"
+  },
+  {
+    "id": "replace",
+    "label": "替换",
+    "description": "在当前文件中查找并替换文本",
+    "category": "edit",
+    "handlerType": "action",
+    "shortcut": "Ctrl+H",
+    "source": "builtin"
+  },
+  {
+    "id": "toggle-fullscreen",
+    "label": "切换全屏",
+    "description": "切换全屏显示模式",
+    "category": "view",
+    "handlerType": "action",
+    "shortcut": "F11",
+    "source": "builtin",
+    "checked": "isFullscreen"
+  },
+  {
+    "id": "titlebar.save-toggle",
+    "label": "标题栏「保存」按钮",
+    "description": "显示/隐藏标题栏工具栏的保存按钮",
+    "category": "view",
+    "handlerType": "toggle",
+    "toggle": { "domain": "layout", "field": "titlebarSave" },
+    "source": "builtin",
+    "checked": "layout.titlebarSave"
+  },
+  {
+    "id": "titlebar.command-palette-toggle",
+    "label": "标题栏「命令面板」按钮",
+    "description": "显示/隐藏标题栏工具栏的命令面板按钮",
+    "category": "view",
+    "handlerType": "toggle",
+    "toggle": { "domain": "layout", "field": "titlebarCommandPalette" },
+    "source": "builtin",
+    "checked": "layout.titlebarCommandPalette"
+  },
+  {
+    "id": "titlebar.terminal-toggle",
+    "label": "标题栏「终端」按钮",
+    "description": "显示/隐藏标题栏工具栏的终端面板切换按钮",
+    "category": "view",
+    "handlerType": "toggle",
+    "toggle": { "domain": "layout", "field": "titlebarTerminal" },
+    "source": "builtin",
+    "checked": "layout.titlebarTerminal"
+  },
+  {
+    "id": "panel.left-mode-toggle",
+    "label": "切换左侧面板显示模式",
+    "description": "左侧面板在嵌入（压缩主区域）与悬浮（覆盖主区域）之间切换",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin",
+    "checked": "layout.panelLeftDisplayMode == 'floating'"
+  },
+  {
+    "id": "panel.right-mode-toggle",
+    "label": "切换右侧面板显示模式",
+    "description": "右侧面板在嵌入（压缩主区域）与悬浮（覆盖主区域）之间切换",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin",
+    "checked": "layout.panelRightDisplayMode == 'floating'"
+  },
+  {
+    "id": "panel.bottom-mode-toggle",
+    "label": "切换底部面板显示模式",
+    "description": "底部面板在嵌入（压缩主区域）与悬浮（覆盖主区域）之间切换",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin",
+    "checked": "layout.panelBottomDisplayMode == 'floating'"
+  },
+  {
+    "id": "view.content-width-toggle",
+    "label": "切换阅读内容宽度（居中/全宽）",
+    "description": "markdown 预览、帮助文档与 AI 会话内容在居中留白与占满主区域之间切换",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin",
+    "checked": "layout.contentWidthMode == 'full'"
+  },
+  {
+    "id": "terminal.new",
+    "label": "新建终端",
+    "description": "创建新的终端会话",
+    "category": "view",
+    "handlerType": "action",
+    "shortcut": "Ctrl+`",
+    "source": "builtin"
+  },
+  {
+    "id": "terminal.toggle",
+    "label": "切换终端面板",
+    "description": "显示或隐藏终端面板",
+    "category": "view",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Shift+`",
+    "source": "builtin"
+  },
+  {
+    "id": "terminal.kill-active",
+    "label": "终止当前终端",
+    "description": "终止当前活跃的终端进程",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "test.run",
+    "label": "运行测试",
+    "description": "打开测试面板运行工作区测试",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "open-test-view",
+    "label": "打开测试面板",
+    "description": "显示测试面板",
+    "category": "view",
+    "handlerType": "action",
+    "icon": "🧪",
+    "source": "builtin"
+  },
+  {
+    "id": "split-editor",
+    "label": "拆分编辑器",
+    "description": "将当前文件在右侧分屏打开",
+    "category": "view",
+    "handlerType": "action",
+    "shortcut": "Ctrl+\\",
+    "source": "builtin"
+  },
+  {
+    "id": "close-group",
+    "label": "关闭分屏",
+    "description": "关闭当前编辑器分栏",
+    "category": "view",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Alt+W",
+    "source": "builtin"
+  },
+  {
+    "id": "focus-next-group",
+    "label": "聚焦下一个分屏",
+    "description": "切换焦点到右侧编辑器组",
+    "category": "view",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Alt+ArrowRight",
+    "source": "builtin"
+  },
+  {
+    "id": "focus-prev-group",
+    "label": "聚焦上一个分屏",
+    "description": "切换焦点到左侧编辑器组",
+    "category": "view",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Alt+ArrowLeft",
+    "source": "builtin"
+  },
+  {
+    "id": "open-command-palette",
+    "label": "打开命令面板",
+    "description": "模糊搜索并执行命令",
+    "category": "view",
+    "handlerType": "action",
+    "shortcut": "Ctrl+Shift+P",
+    "icon": "🔍",
+    "source": "builtin"
+  },
+  {
+    "id": "focus-search-box",
+    "label": "随处搜索",
+    "description": "聚焦标题栏随处搜索框",
+    "category": "view",
+    "handlerType": "action",
+    "shortcut": "Double Shift",
+    "icon": "🔍",
+    "source": "builtin"
+  },
+  {
+    "id": "open-settings",
+    "label": "打开设置",
+    "description": "打开设置面板",
+    "category": "view",
+    "handlerType": "action",
+    "shortcut": "Ctrl+,",
+    "icon": "⚙",
+    "source": "builtin"
+  },
+  {
+    "id": "open-plugins",
+    "label": "打开插件",
+    "description": "打开插件管理面板",
+    "category": "view",
+    "handlerType": "action",
+    "icon": "🧩",
+    "source": "builtin"
+  },
+  {
+    "id": "open-system-entities",
+    "label": "打开插件系统",
+    "description": "查看全部实体声明与状态（host/内部插件/外部插件/客户端）",
+    "category": "view",
+    "handlerType": "action",
+    "icon": "🧰",
+    "source": "builtin"
+  },
+  {
+    "id": "open-user-management",
+    "label": "打开用户管理",
+    "description": "查看/新建/编辑/删除登录用户，重置密码",
+    "category": "view",
+    "handlerType": "action",
+    "icon": "👤",
+    "source": "builtin"
+  },
+  {
+    "id": "quick-open",
+    "label": "快速打开文件",
+    "description": "按文件名快速跳转到文件",
+    "category": "view",
+    "handlerType": "action",
+    "shortcut": "Ctrl+P",
+    "source": "builtin"
+  },
+  {
+    "id": "toggle-sidebar",
+    "label": "切换侧边栏",
+    "description": "显示或隐藏左侧图标栏",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "format-document",
+    "label": "格式化文档",
+    "description": "使用 LSP 服务器格式化当前文件",
+    "category": "lsp",
+    "handlerType": "action",
+    "shortcut": "Shift+Alt+F",
+    "source": "builtin"
+  },
+  {
+    "id": "go-to-definition",
+    "label": "跳转到定义",
+    "description": "跳转到光标下标识符的定义位置",
+    "category": "lsp",
+    "handlerType": "action",
+    "shortcut": "F12",
+    "source": "builtin"
+  },
+  {
+    "id": "rename-symbol",
+    "label": "重命名符号",
+    "description": "重命名光标下的标识符",
+    "category": "lsp",
+    "handlerType": "action",
+    "shortcut": "F2",
+    "source": "builtin"
+  },
+  {
+    "id": "find-references",
+    "label": "查找引用",
+    "description": "查找光标下标识符的所有引用",
+    "category": "lsp",
+    "handlerType": "action",
+    "shortcut": "Shift+F12",
+    "source": "builtin"
+  },
+  {
+    "id": "git.commit",
+    "label": "Git 提交",
+    "description": "提交暂存区的更改",
+    "category": "git",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "git.stage",
+    "label": "Git 暂存",
+    "description": "暂存文件改动到索引",
+    "category": "git",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "closeTab",
+    "label": "关闭标签页",
+    "description": "关闭右键命中的标签页（无则当前）",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "closeOtherTabs",
+    "label": "关闭其他标签页",
+    "description": "关闭除命中标签页外的全部标签页",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "closeRightTabs",
+    "label": "关闭右侧标签页",
+    "description": "关闭命中标签页右侧的全部标签页",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "copyTabPath",
+    "label": "复制标签页文件路径",
+    "description": "复制标签页对应文件的完整路径",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "closePanel",
+    "label": "关闭面板",
+    "description": "关闭右键的面板",
+    "category": "view",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "openFile",
+    "label": "打开",
+    "description": "打开项目树中选中的文件",
+    "category": "file",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "expandFolder",
+    "label": "展开",
+    "description": "展开/收起项目树中的文件夹",
+    "category": "file",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "copyPath",
+    "label": "复制路径",
+    "description": "复制项目树条目的完整路径",
+    "category": "file",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "newFile",
+    "label": "新建文件...",
+    "description": "在目标目录新建文件",
+    "category": "file",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "newFolder",
+    "label": "新建文件夹...",
+    "description": "在目标目录新建文件夹",
+    "category": "file",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "uploadFiles",
+    "label": "上传文件...",
+    "description": "从本地上传文件到目标目录",
+    "category": "file",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "renameFile",
+    "label": "重命名",
+    "description": "重命名项目树条目",
+    "category": "file",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "deleteFile",
+    "label": "删除",
+    "description": "删除项目树条目（确认后执行）",
+    "category": "file",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "renameSession",
+    "label": "编辑会话（重命名）",
+    "description": "重命名 AI 会话标题",
+    "category": "ai",
+    "handlerType": "action",
+    "source": "builtin"
+  },
+  {
+    "id": "deleteSession",
+    "label": "删除会话",
+    "description": "删除 AI 会话（确认后执行）",
+    "category": "ai",
+    "handlerType": "action",
+    "source": "builtin"
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "editor/tab/context": [
+    {
+      "command": "closeTab",
+      "group": "0_close"
+    },
+    {
+      "command": "closeOtherTabs",
+      "group": "0_close",
+      "when": "tabCount > 1"
+    },
+    {
+      "command": "closeRightTabs",
+      "group": "0_close",
+      "when": "tabCount > 1"
+    },
+    {
+      "command": "copyTabPath",
+      "group": "1_clipboard"
+    }
+  ],
+  "panel/header/context": [
+    {
+      "command": "closePanel",
+      "group": "0_panel"
+    }
+  ],
+  "view/project-panel/item/context": [
+    {
+      "command": "openFile",
+      "group": "0_open",
+      "when": "!resourceIsFolder"
+    },
+    {
+      "command": "expandFolder",
+      "group": "0_open",
+      "when": "resourceIsFolder"
+    },
+    {
+      "command": "copyPath",
+      "group": "1_clipboard"
+    },
+    {
+      "command": "newFile",
+      "group": "2_new",
+      "when": "resourceIsFolder"
+    },
+    {
+      "command": "newFolder",
+      "group": "2_new",
+      "when": "resourceIsFolder"
+    },
+    {
+      "command": "uploadFiles",
+      "group": "2_new",
+      "when": "resourceIsFolder"
+    },
+    {
+      "command": "renameFile",
+      "group": "3_modify",
+      "when": "!resourceIsRoot"
+    },
+    {
+      "command": "deleteFile",
+      "group": "3_modify",
+      "when": "!resourceIsRoot"
+    }
+  ],
+  "view/project-panel/context": [
+    {
+      "command": "newFile",
+      "group": "0_new"
+    },
+    {
+      "command": "newFolder",
+      "group": "0_new"
+    },
+    {
+      "command": "uploadFiles",
+      "group": "0_new"
+    }
+  ],
+  "view/ai-sessions/item/context": [
+    {
+      "command": "renameSession",
+      "group": "0_modify"
+    },
+    {
+      "command": "deleteSession",
+      "group": "1_session"
+    }
+  ],
+  "activitybar/left/item/context": [],
+  "activitybar/right/item/context": [],
+  "statusbar/item/context": [],
+  "titlebar/container/context": [
+    {
+      "command": "titlebar.save-toggle",
+      "group": "0_toolbar",
+      "checked": "layout.titlebarSave"
+    },
+    {
+      "command": "titlebar.command-palette-toggle",
+      "group": "0_toolbar",
+      "checked": "layout.titlebarCommandPalette"
+    },
+    {
+      "command": "titlebar.terminal-toggle",
+      "group": "0_toolbar",
+      "checked": "layout.titlebarTerminal"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "dark",
+  "colors": {
+    "--bg-darkest": "#1e1f22",
+    "--bg-dark": "#2b2d30",
+    "--bg-medium": "#313336",
+    "--bg-light": "#3c3f41",
+    "--bg-lighter": "#4e5254",
+    "--bg-hover": "#4b4d4f",
+    "--bg-active": "#4f5254",
+    "--border-color": "#4e5254",
+    "--text-primary": "#bbbbbb",
+    "--text-secondary": "#808080",
+    "--text-bright": "#a9b7c6",
+    "--text-white": "#dfdfdf",
+    "--accent-orange": "#c97a2e",
+    "--accent-orange-hover": "#e08a3a",
+    "--accent-blue": "#3592c4",
+    "--accent-green": "#499c54",
+    "--accent-red": "#bc3f3c",
+    "--accent-purple": "#9876aa",
+    "--panel-header-height": "28px"
+  }
+}

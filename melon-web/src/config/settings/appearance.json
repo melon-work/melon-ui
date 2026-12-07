@@ -1,0 +1,35 @@
+{
+  "id": "appearance",
+  "label": "外观",
+  "category": "appearance",
+  "icon": "🎨",
+  "scope": "global",
+  "schema": {
+    "theme": {
+      "type": "enum",
+      "default": "dark",
+      "enum": ["dark", "light", "high-contrast"],
+      "enumLabels": { "dark": "深色", "light": "浅色", "high-contrast": "高对比" },
+      "description": "颜色主题"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "Consolas, \"Courier New\", monospace",
+      "description": "编辑器与界面字体族"
+    },
+    "fontSize": {
+      "type": "number",
+      "default": 14,
+      "min": 10,
+      "max": 24,
+      "description": "界面基础字号"
+    },
+    "iconTheme": {
+      "type": "enum",
+      "default": "default",
+      "enum": ["default", "minimal"],
+      "enumLabels": { "default": "默认", "minimal": "极简" },
+      "description": "图标主题"
+    }
+  }
+}

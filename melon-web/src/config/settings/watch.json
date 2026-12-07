@@ -1,0 +1,29 @@
+{
+  "id": "core.watch",
+  "label": "文件监听",
+  "category": "files",
+  "scope": "global",
+  "order": 100,
+  "schema": {
+    "useGitignore": {
+      "type": "boolean",
+      "default": false,
+      "description": "参考 .gitignore 排除监听（gitignore 语义 ≠ 监听语义，默认关闭）"
+    },
+    "builtin": {
+      "type": "array",
+      "default": [".git/", ".melon/", "node_modules/"],
+      "description": "内置排除集（gitignore 语法；清空 = 无内置排除）"
+    },
+    "add": {
+      "type": "array",
+      "default": [],
+      "description": "追加排除（gitignore 语法，如 *.log、vendor/）"
+    },
+    "remove": {
+      "type": "array",
+      "default": [],
+      "description": "取消排除（覆盖内置/全局排除，如 dist/）"
+    }
+  }
+}

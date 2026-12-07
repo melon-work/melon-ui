@@ -1,0 +1,78 @@
+{
+  "top": [
+    {
+      "id": "projects",
+      "icon": "📁",
+      "title": "项目",
+      "action": "view:project-panel"
+    },
+    {
+      "id": "search",
+      "icon": "🔍",
+      "title": "搜索",
+      "action": "view:search-results"
+    },
+    {
+      "id": "favorites",
+      "icon": "⭐",
+      "title": "收藏夹",
+      "action": "view:favorites"
+    },
+    {
+      "id": "database",
+      "icon": "💻",
+      "title": "数据库",
+      "action": "view:database"
+    },
+    {
+      "id": "plugins",
+      "icon": "🧩",
+      "title": "插件",
+      "action": "view:plugins"
+    },
+    {
+      "id": "system-entities",
+      "icon": "🧰",
+      "title": "插件系统",
+      "action": "view:system-entities"
+    },
+    {
+      "id": "contributions",
+      "icon": "🎛",
+      "title": "贡献点",
+      "action": "view:contributions"
+    },
+    {
+      "id": "user-management",
+      "icon": "👤",
+      "title": "用户",
+      "action": "view:user-management"
+    }
+  ],
+  "bottom": [
+    {
+      "id": "terminal",
+      "icon": "💻",
+      "title": "终端",
+      "action": "view:terminal"
+    },
+    {
+      "id": "problems",
+      "icon": "⚠",
+      "title": "问题",
+      "action": "view:problems"
+    },
+    {
+      "id": "output",
+      "icon": "📄",
+      "title": "输出",
+      "action": "view:output"
+    },
+    {
+      "id": "test",
+      "icon": "🧪",
+      "title": "测试",
+      "action": "view:test"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Playwright test results (auto-generated)
+test-results/
+
+# e2e 调试产物（截图、临时输出）
+e2e/screenshots/
+e2e/*.png
+e2e/r9-output.txt
+
+# 临时工作目录
+tmp/
+
+# Test process artifacts (screenshots, logs, temp scripts)
+_test-artifacts/
+
+# Local env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

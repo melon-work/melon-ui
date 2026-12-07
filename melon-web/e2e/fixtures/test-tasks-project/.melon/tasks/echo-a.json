@@ -1,0 +1,10 @@
+{
+  "id": "echo-a",
+  "label": "Echo A（链首）",
+  "type": "process",
+  "command": "cmd",
+  "args": ["/c", "echo", "A-OK"],
+  "group": "demo",
+  "presentation": { "focus": false, "clear": true },
+  "dependsOn": []
+}

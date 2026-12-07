@@ -1,0 +1,60 @@
+{
+  "top": [
+    {
+      "id": "structure",
+      "icon": "📐",
+      "title": "结构",
+      "action": "view:structure"
+    },
+    {
+      "id": "tasks",
+      "icon": "📋",
+      "title": "任务",
+      "action": "view:tasks"
+    },
+    {
+      "id": "flows",
+      "icon": "🔀",
+      "title": "流程",
+      "action": "view:flows"
+    },
+    {
+      "id": "cargo",
+      "icon": "♻",
+      "title": "Cargo",
+      "action": "view:cargo"
+    },
+    {
+      "id": "modules",
+      "icon": "⚖",
+      "title": "模块",
+      "action": "view:modules"
+    }
+  ],
+  "bottom": [
+    {
+      "id": "debug",
+      "icon": "🐛",
+      "title": "调试",
+      "action": "view:debug"
+    },
+    {
+      "id": "git",
+      "icon": "⚖",
+      "title": "Git",
+      "action": "view:git"
+    },
+    {
+      "id": "todo",
+      "icon": "☐",
+      "title": "TODO",
+      "action": "view:todo"
+    },
+    {
+      "id": "settings",
+      "icon": "⚙",
+      "title": "设置",
+      "action": "view:settings:main"
+    }
+  ]
+}

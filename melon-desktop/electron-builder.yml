@@ -1,0 +1,46 @@
+appId: com.melon.ide
+# productName 决定 exe 文件名（Melon.exe）；任务管理器显示的进程名取自 exe
+# 版本资源的 FileDescription，由下方 afterPack 钩子写入（= productName）
+productName: Melon
+afterPack: ./afterpack.js
+directories:
+  # 产物输出到仓库根 dist/desktop/（dist/ 是通用目录，各产物用各自子目录）
+  output: ../../dist/desktop
+files:
+  - dist/**/*
+  - frontend/**/*
+  # 主进程 BrowserWindow icon 按此路径加载（src/main.ts 的 __dirname/../build/）
+  - build/icon.ico
+# 后端产物不进 asar，作为外部资源释放到 process.resourcesPath
+extraResources:
+  - from: ../../melon-sys/target/release/melon-app.exe
+    to: melon-backend/melon-app.exe
+    filter: ['**/*']
+  - from: ../../melon-sys/config
+    to: melon-backend/config
+    filter: ['**/*']
+  # Runtime data/plugins only release empty directory skeletons (assembled by pack-desktop.bat into .backend-staging).
+  # Must not point to melon-sys/data: that is the dev machine's runtime data (users/tunnel config/API keys);
+  # packaging it wholesale means directory-overwrite upgrades wipe out user production data (2026-10-22 incident)
+  - from: .backend-staging/data
+    to: melon-backend/data
+    filter: ['**/*']
+  - from: .backend-staging/plugins
+    to: melon-backend/plugins
+    filter: ['**/*']
+  # 外部插件（staging 由 scripts/pack-desktop-plugins.ps1 组装：manifest + release exe + ui/）
+  # 后端 cwd 为 resources/melon-backend/，配置中 "../melon-plugins" 解析到 resources/melon-plugins/
+  - from: .plugin-staging
+    to: melon-plugins
+    filter: ['**/*']
+win:
+  target:
+    - dir
+  artifactName: MelonIDE-${version}
+  # 必须保持 false：electron-builder 内置 rcedit 会让 app-builder 下载
+  # winCodeSign 工具包（GitHub 不可达；且其内含的 macOS 符号链接在
+  # 非管理员 Windows 上解压失败）。exe 元数据改由 afterpack.js 用
+  # vendor/resedit（纯 JS PE 编辑库）完成，见 vendor/resedit/README.md。
+  signAndEditExecutable: false
+# 便携版单目录：不写注册表、不创建快捷方式，解压即用
+# 如需安装包版本，将 win.target 改为 ['nsis'] 并添加 nsis 配置块

@@ -1,0 +1,10 @@
+{
+  "id": "echo-c",
+  "label": "Echo C（依赖 B，链尾入口）",
+  "type": "process",
+  "command": "cmd",
+  "args": ["/c", "echo", "C-OK"],
+  "group": "demo",
+  "presentation": { "focus": false, "clear": true },
+  "dependsOn": ["echo-b"]
+}
