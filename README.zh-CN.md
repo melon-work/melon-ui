@@ -14,7 +14,7 @@
 ## 环境要求
 
 - Node 20 或更高版本，以及 npm。
-- 一个正在运行的 Melon 宿主用于连接。它随 [melon](https://github.com/melon-work/melon/releases) 仓库发布的构建一起提供。
+- 一个正在运行的 Melon 宿主用于连接。可以取 [melon](https://github.com/melon-work/melon/releases) 发布的桌面构建，也可以取 [melon-core](https://github.com/melon-work/melon-core) 发布的单独宿主包。
 
 ## 构建 Web IDE
 

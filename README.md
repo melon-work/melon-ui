@@ -14,7 +14,7 @@ The front end talks to the back end over WebSocket with framed JSON-RPC 2.0 mess
 ## Requirements
 
 - Node 20 or later, and npm.
-- A running Melon host to connect to. It ships with the builds published on the [melon](https://github.com/melon-work/melon/releases) repository.
+- A running Melon host to connect to. Take it from the desktop builds on [melon](https://github.com/melon-work/melon/releases), or from the standalone host builds on [melon-core](https://github.com/melon-work/melon-core).
 
 ## Build the web IDE
 
